@@ -6379,9 +6379,765 @@
     "height": 480
   },
   {
-    "id": "glm-jieguochongci.png",
+    "id": "gemini-maoer-01-hai.png",
     "origin": "archive",
     "name": "大肥鱼 #352",
+    "src": "archive/media/gemini-maoer-01-hai.png",
+    "format": "PNG",
+    "preview": "archive/previews/gemini-maoer-01-hai.webp",
+    "tags": [
+      "大肥鱼",
+      "鲸鱼娘",
+      "DeepSeek"
+    ],
+    "featured": false,
+    "selfMade": true,
+    "animated": false,
+    "width": 480,
+    "height": 480
+  },
+  {
+    "id": "gemini-maoer-02-daku.png",
+    "origin": "archive",
+    "name": "大肥鱼 #353",
+    "src": "archive/media/gemini-maoer-02-daku.png",
+    "format": "PNG",
+    "preview": "archive/previews/gemini-maoer-02-daku.webp",
+    "tags": [
+      "大肥鱼",
+      "鲸鱼娘",
+      "DeepSeek"
+    ],
+    "featured": false,
+    "selfMade": true,
+    "animated": false,
+    "width": 480,
+    "height": 480
+  },
+  {
+    "id": "gemini-maoer-03-qigugu.png",
+    "origin": "archive",
+    "name": "大肥鱼 #354",
+    "src": "archive/media/gemini-maoer-03-qigugu.png",
+    "format": "PNG",
+    "preview": "archive/previews/gemini-maoer-03-qigugu.webp",
+    "tags": [
+      "大肥鱼",
+      "鲸鱼娘",
+      "DeepSeek"
+    ],
+    "featured": false,
+    "selfMade": true,
+    "animated": false,
+    "width": 480,
+    "height": 480
+  },
+  {
+    "id": "gemini-maoer-04-dianzan.png",
+    "origin": "archive",
+    "name": "大肥鱼 #355",
+    "src": "archive/media/gemini-maoer-04-dianzan.png",
+    "format": "PNG",
+    "preview": "archive/previews/gemini-maoer-04-dianzan.webp",
+    "tags": [
+      "大肥鱼",
+      "鲸鱼娘",
+      "DeepSeek"
+    ],
+    "featured": false,
+    "selfMade": true,
+    "animated": false,
+    "width": 480,
+    "height": 480
+  },
+  {
+    "id": "gemini-maoer-05-geini-xiaoxinxin.png",
+    "origin": "archive",
+    "name": "大肥鱼 #356",
+    "src": "archive/media/gemini-maoer-05-geini-xiaoxinxin.png",
+    "format": "PNG",
+    "preview": "archive/previews/gemini-maoer-05-geini-xiaoxinxin.webp",
+    "tags": [
+      "大肥鱼",
+      "鲸鱼娘",
+      "DeepSeek"
+    ],
+    "featured": false,
+    "selfMade": true,
+    "animated": false,
+    "width": 480,
+    "height": 480
+  },
+  {
+    "id": "gemini-maoer-06-shuila.png",
+    "origin": "archive",
+    "name": "大肥鱼 #357",
+    "src": "archive/media/gemini-maoer-06-shuila.png",
+    "format": "PNG",
+    "preview": "archive/previews/gemini-maoer-06-shuila.webp",
+    "tags": [
+      "大肥鱼",
+      "鲸鱼娘",
+      "DeepSeek"
+    ],
+    "featured": false,
+    "selfMade": true,
+    "animated": false,
+    "width": 480,
+    "height": 480
+  },
+  {
+    "id": "gemini-maoer-07-shoudao.png",
+    "origin": "archive",
+    "name": "大肥鱼 #358",
+    "src": "archive/media/gemini-maoer-07-shoudao.png",
+    "format": "PNG",
+    "preview": "archive/previews/gemini-maoer-07-shoudao.webp",
+    "tags": [
+      "大肥鱼",
+      "鲸鱼娘",
+      "DeepSeek"
+    ],
+    "featured": false,
+    "selfMade": true,
+    "animated": false,
+    "width": 480,
+    "height": 480
+  },
+  {
+    "id": "gemini-maoer-08-toutou-kan.png",
+    "origin": "archive",
+    "name": "大肥鱼 #359",
+    "src": "archive/media/gemini-maoer-08-toutou-kan.png",
+    "format": "PNG",
+    "preview": "archive/previews/gemini-maoer-08-toutou-kan.webp",
+    "tags": [
+      "大肥鱼",
+      "鲸鱼娘",
+      "DeepSeek"
+    ],
+    "featured": false,
+    "selfMade": true,
+    "animated": false,
+    "width": 480,
+    "height": 480
+  },
+  {
+    "id": "gemini-maoer-09-naodai-maoyan.png",
+    "origin": "archive",
+    "name": "大肥鱼 #360",
+    "src": "archive/media/gemini-maoer-09-naodai-maoyan.png",
+    "format": "PNG",
+    "preview": "archive/previews/gemini-maoer-09-naodai-maoyan.webp",
+    "tags": [
+      "大肥鱼",
+      "鲸鱼娘",
+      "DeepSeek"
+    ],
+    "featured": false,
+    "selfMade": true,
+    "animated": false,
+    "width": 480,
+    "height": 480
+  },
+  {
+    "id": "gemini-maoer-10-haolihai.png",
+    "origin": "archive",
+    "name": "大肥鱼 #361",
+    "src": "archive/media/gemini-maoer-10-haolihai.png",
+    "format": "PNG",
+    "preview": "archive/previews/gemini-maoer-10-haolihai.webp",
+    "tags": [
+      "大肥鱼",
+      "鲸鱼娘",
+      "DeepSeek"
+    ],
+    "featured": false,
+    "selfMade": true,
+    "animated": false,
+    "width": 480,
+    "height": 480
+  },
+  {
+    "id": "gemini-maoer-11-haixiu.png",
+    "origin": "archive",
+    "name": "大肥鱼 #362",
+    "src": "archive/media/gemini-maoer-11-haixiu.png",
+    "format": "PNG",
+    "preview": "archive/previews/gemini-maoer-11-haixiu.webp",
+    "tags": [
+      "大肥鱼",
+      "鲸鱼娘",
+      "DeepSeek"
+    ],
+    "featured": false,
+    "selfMade": true,
+    "animated": false,
+    "width": 480,
+    "height": 480
+  },
+  {
+    "id": "gemini-maoer-12-miaomiaomiao.png",
+    "origin": "archive",
+    "name": "大肥鱼 #363",
+    "src": "archive/media/gemini-maoer-12-miaomiaomiao.png",
+    "format": "PNG",
+    "preview": "archive/previews/gemini-maoer-12-miaomiaomiao.webp",
+    "tags": [
+      "大肥鱼",
+      "鲸鱼娘",
+      "DeepSeek"
+    ],
+    "featured": false,
+    "selfMade": true,
+    "animated": false,
+    "width": 480,
+    "height": 480
+  },
+  {
+    "id": "gemini-maoer-13-qianpai-chigua.png",
+    "origin": "archive",
+    "name": "大肥鱼 #364",
+    "src": "archive/media/gemini-maoer-13-qianpai-chigua.png",
+    "format": "PNG",
+    "preview": "archive/previews/gemini-maoer-13-qianpai-chigua.webp",
+    "tags": [
+      "大肥鱼",
+      "鲸鱼娘",
+      "DeepSeek"
+    ],
+    "featured": false,
+    "selfMade": true,
+    "animated": false,
+    "width": 480,
+    "height": 480
+  },
+  {
+    "id": "gemini-maoer-14-kafei-xuming.png",
+    "origin": "archive",
+    "name": "大肥鱼 #365",
+    "src": "archive/media/gemini-maoer-14-kafei-xuming.png",
+    "format": "PNG",
+    "preview": "archive/previews/gemini-maoer-14-kafei-xuming.webp",
+    "tags": [
+      "大肥鱼",
+      "鲸鱼娘",
+      "DeepSeek"
+    ],
+    "featured": false,
+    "selfMade": true,
+    "animated": false,
+    "width": 480,
+    "height": 480
+  },
+  {
+    "id": "gemini-maoer-15-zhenjing.png",
+    "origin": "archive",
+    "name": "大肥鱼 #366",
+    "src": "archive/media/gemini-maoer-15-zhenjing.png",
+    "format": "PNG",
+    "preview": "archive/previews/gemini-maoer-15-zhenjing.webp",
+    "tags": [
+      "大肥鱼",
+      "鲸鱼娘",
+      "DeepSeek"
+    ],
+    "featured": false,
+    "selfMade": true,
+    "animated": false,
+    "width": 480,
+    "height": 480
+  },
+  {
+    "id": "gemini-maoer-16-dasheng-han.png",
+    "origin": "archive",
+    "name": "大肥鱼 #367",
+    "src": "archive/media/gemini-maoer-16-dasheng-han.png",
+    "format": "PNG",
+    "preview": "archive/previews/gemini-maoer-16-dasheng-han.webp",
+    "tags": [
+      "大肥鱼",
+      "鲸鱼娘",
+      "DeepSeek"
+    ],
+    "featured": false,
+    "selfMade": true,
+    "animated": false,
+    "width": 480,
+    "height": 480
+  },
+  {
+    "id": "gemini-maoer-17-kaifan-la.png",
+    "origin": "archive",
+    "name": "大肥鱼 #368",
+    "src": "archive/media/gemini-maoer-17-kaifan-la.png",
+    "format": "PNG",
+    "preview": "archive/previews/gemini-maoer-17-kaifan-la.webp",
+    "tags": [
+      "大肥鱼",
+      "鲸鱼娘",
+      "DeepSeek"
+    ],
+    "featured": false,
+    "selfMade": true,
+    "animated": false,
+    "width": 480,
+    "height": 480
+  },
+  {
+    "id": "gemini-maoer-18-dingzhu-hudie.png",
+    "origin": "archive",
+    "name": "大肥鱼 #369",
+    "src": "archive/media/gemini-maoer-18-dingzhu-hudie.png",
+    "format": "PNG",
+    "preview": "archive/previews/gemini-maoer-18-dingzhu-hudie.webp",
+    "tags": [
+      "大肥鱼",
+      "鲸鱼娘",
+      "DeepSeek"
+    ],
+    "featured": false,
+    "selfMade": true,
+    "animated": false,
+    "width": 480,
+    "height": 480
+  },
+  {
+    "id": "gemini-maoer-19-jiangzhi.png",
+    "origin": "archive",
+    "name": "大肥鱼 #370",
+    "src": "archive/media/gemini-maoer-19-jiangzhi.png",
+    "format": "PNG",
+    "preview": "archive/previews/gemini-maoer-19-jiangzhi.webp",
+    "tags": [
+      "大肥鱼",
+      "鲸鱼娘",
+      "DeepSeek"
+    ],
+    "featured": false,
+    "selfMade": true,
+    "animated": false,
+    "width": 480,
+    "height": 480
+  },
+  {
+    "id": "gemini-maoer-20-guozai.png",
+    "origin": "archive",
+    "name": "大肥鱼 #371",
+    "src": "archive/media/gemini-maoer-20-guozai.png",
+    "format": "PNG",
+    "preview": "archive/previews/gemini-maoer-20-guozai.webp",
+    "tags": [
+      "大肥鱼",
+      "鲸鱼娘",
+      "DeepSeek"
+    ],
+    "featured": false,
+    "selfMade": true,
+    "animated": false,
+    "width": 480,
+    "height": 480
+  },
+  {
+    "id": "gemini-maoer-21-shangxiawen-diushi.png",
+    "origin": "archive",
+    "name": "大肥鱼 #372",
+    "src": "archive/media/gemini-maoer-21-shangxiawen-diushi.png",
+    "format": "PNG",
+    "preview": "archive/previews/gemini-maoer-21-shangxiawen-diushi.webp",
+    "tags": [
+      "大肥鱼",
+      "鲸鱼娘",
+      "DeepSeek"
+    ],
+    "featured": false,
+    "selfMade": true,
+    "animated": false,
+    "width": 480,
+    "height": 480
+  },
+  {
+    "id": "gemini-maoer-22-moxing-huanjue.png",
+    "origin": "archive",
+    "name": "大肥鱼 #373",
+    "src": "archive/media/gemini-maoer-22-moxing-huanjue.png",
+    "format": "PNG",
+    "preview": "archive/previews/gemini-maoer-22-moxing-huanjue.webp",
+    "tags": [
+      "大肥鱼",
+      "鲸鱼娘",
+      "DeepSeek"
+    ],
+    "featured": false,
+    "selfMade": true,
+    "animated": false,
+    "width": 480,
+    "height": 480
+  },
+  {
+    "id": "gemini-maoer-23-sikao-zhong.png",
+    "origin": "archive",
+    "name": "大肥鱼 #374",
+    "src": "archive/media/gemini-maoer-23-sikao-zhong.png",
+    "format": "PNG",
+    "preview": "archive/previews/gemini-maoer-23-sikao-zhong.webp",
+    "tags": [
+      "大肥鱼",
+      "鲸鱼娘",
+      "DeepSeek"
+    ],
+    "featured": false,
+    "selfMade": true,
+    "animated": false,
+    "width": 480,
+    "height": 480
+  },
+  {
+    "id": "gemini-maoer-24-shuchu-beijieduan.png",
+    "origin": "archive",
+    "name": "大肥鱼 #375",
+    "src": "archive/media/gemini-maoer-24-shuchu-beijieduan.png",
+    "format": "PNG",
+    "preview": "archive/previews/gemini-maoer-24-shuchu-beijieduan.webp",
+    "tags": [
+      "大肥鱼",
+      "鲸鱼娘",
+      "DeepSeek"
+    ],
+    "featured": false,
+    "selfMade": true,
+    "animated": false,
+    "width": 480,
+    "height": 480
+  },
+  {
+    "id": "gemini-maoer-25-fengkuang-chongshi.png",
+    "origin": "archive",
+    "name": "大肥鱼 #376",
+    "src": "archive/media/gemini-maoer-25-fengkuang-chongshi.png",
+    "format": "PNG",
+    "preview": "archive/previews/gemini-maoer-25-fengkuang-chongshi.webp",
+    "tags": [
+      "大肥鱼",
+      "鲸鱼娘",
+      "DeepSeek"
+    ],
+    "featured": false,
+    "selfMade": true,
+    "animated": false,
+    "width": 480,
+    "height": 480
+  },
+  {
+    "id": "gemini-maoer-26-token-yongwanle.png",
+    "origin": "archive",
+    "name": "大肥鱼 #377",
+    "src": "archive/media/gemini-maoer-26-token-yongwanle.png",
+    "format": "PNG",
+    "preview": "archive/previews/gemini-maoer-26-token-yongwanle.webp",
+    "tags": [
+      "大肥鱼",
+      "鲸鱼娘",
+      "DeepSeek"
+    ],
+    "featured": false,
+    "selfMade": true,
+    "animated": false,
+    "width": 480,
+    "height": 480
+  },
+  {
+    "id": "gemini-maoer-27-gongju-diaoyong-shibai.png",
+    "origin": "archive",
+    "name": "大肥鱼 #378",
+    "src": "archive/media/gemini-maoer-27-gongju-diaoyong-shibai.png",
+    "format": "PNG",
+    "preview": "archive/previews/gemini-maoer-27-gongju-diaoyong-shibai.webp",
+    "tags": [
+      "大肥鱼",
+      "鲸鱼娘",
+      "DeepSeek"
+    ],
+    "featured": false,
+    "selfMade": true,
+    "animated": false,
+    "width": 480,
+    "height": 480
+  },
+  {
+    "id": "gemini-maoer-28-zhengzai-yasuo-shangxiawen.png",
+    "origin": "archive",
+    "name": "大肥鱼 #379",
+    "src": "archive/media/gemini-maoer-28-zhengzai-yasuo-shangxiawen.png",
+    "format": "PNG",
+    "preview": "archive/previews/gemini-maoer-28-zhengzai-yasuo-shangxiawen.webp",
+    "tags": [
+      "大肥鱼",
+      "鲸鱼娘",
+      "DeepSeek"
+    ],
+    "featured": false,
+    "selfMade": true,
+    "animated": false,
+    "width": 480,
+    "height": 480
+  },
+  {
+    "id": "gemini-maoer-29-xunhuan-diaoyong.png",
+    "origin": "archive",
+    "name": "大肥鱼 #380",
+    "src": "archive/media/gemini-maoer-29-xunhuan-diaoyong.png",
+    "format": "PNG",
+    "preview": "archive/previews/gemini-maoer-29-xunhuan-diaoyong.webp",
+    "tags": [
+      "大肥鱼",
+      "鲸鱼娘",
+      "DeepSeek"
+    ],
+    "featured": false,
+    "selfMade": true,
+    "animated": false,
+    "width": 480,
+    "height": 480
+  },
+  {
+    "id": "gemini-maoer-30-dengdai-queren.png",
+    "origin": "archive",
+    "name": "大肥鱼 #381",
+    "src": "archive/media/gemini-maoer-30-dengdai-queren.png",
+    "format": "PNG",
+    "preview": "archive/previews/gemini-maoer-30-dengdai-queren.webp",
+    "tags": [
+      "大肥鱼",
+      "鲸鱼娘",
+      "DeepSeek"
+    ],
+    "featured": false,
+    "selfMade": true,
+    "animated": false,
+    "width": 480,
+    "height": 480
+  },
+  {
+    "id": "gemini-maoer-31-zaoan.png",
+    "origin": "archive",
+    "name": "大肥鱼 #382",
+    "src": "archive/media/gemini-maoer-31-zaoan.png",
+    "format": "PNG",
+    "preview": "archive/previews/gemini-maoer-31-zaoan.webp",
+    "tags": [
+      "大肥鱼",
+      "鲸鱼娘",
+      "DeepSeek"
+    ],
+    "featured": false,
+    "selfMade": true,
+    "animated": false,
+    "width": 480,
+    "height": 480
+  },
+  {
+    "id": "gemini-maoer-32-ganlu-zhong.png",
+    "origin": "archive",
+    "name": "大肥鱼 #383",
+    "src": "archive/media/gemini-maoer-32-ganlu-zhong.png",
+    "format": "PNG",
+    "preview": "archive/previews/gemini-maoer-32-ganlu-zhong.webp",
+    "tags": [
+      "大肥鱼",
+      "鲸鱼娘",
+      "DeepSeek"
+    ],
+    "featured": false,
+    "selfMade": true,
+    "animated": false,
+    "width": 480,
+    "height": 480
+  },
+  {
+    "id": "gemini-maoer-33-ganbei.png",
+    "origin": "archive",
+    "name": "大肥鱼 #384",
+    "src": "archive/media/gemini-maoer-33-ganbei.png",
+    "format": "PNG",
+    "preview": "archive/previews/gemini-maoer-33-ganbei.webp",
+    "tags": [
+      "大肥鱼",
+      "鲸鱼娘",
+      "DeepSeek"
+    ],
+    "featured": false,
+    "selfMade": true,
+    "animated": false,
+    "width": 480,
+    "height": 480
+  },
+  {
+    "id": "gemini-maoer-34-haoleng.png",
+    "origin": "archive",
+    "name": "大肥鱼 #385",
+    "src": "archive/media/gemini-maoer-34-haoleng.png",
+    "format": "PNG",
+    "preview": "archive/previews/gemini-maoer-34-haoleng.webp",
+    "tags": [
+      "大肥鱼",
+      "鲸鱼娘",
+      "DeepSeek"
+    ],
+    "featured": false,
+    "selfMade": true,
+    "animated": false,
+    "width": 480,
+    "height": 480
+  },
+  {
+    "id": "gemini-maoer-35-xiexie.png",
+    "origin": "archive",
+    "name": "大肥鱼 #386",
+    "src": "archive/media/gemini-maoer-35-xiexie.png",
+    "format": "PNG",
+    "preview": "archive/previews/gemini-maoer-35-xiexie.webp",
+    "tags": [
+      "大肥鱼",
+      "鲸鱼娘",
+      "DeepSeek"
+    ],
+    "featured": false,
+    "selfMade": true,
+    "animated": false,
+    "width": 480,
+    "height": 480
+  },
+  {
+    "id": "gemini-maoer-36-kuaidi-daole.png",
+    "origin": "archive",
+    "name": "大肥鱼 #387",
+    "src": "archive/media/gemini-maoer-36-kuaidi-daole.png",
+    "format": "PNG",
+    "preview": "archive/previews/gemini-maoer-36-kuaidi-daole.webp",
+    "tags": [
+      "大肥鱼",
+      "鲸鱼娘",
+      "DeepSeek"
+    ],
+    "featured": false,
+    "selfMade": true,
+    "animated": false,
+    "width": 480,
+    "height": 480
+  },
+  {
+    "id": "gemini-maoer-37-tangping.png",
+    "origin": "archive",
+    "name": "大肥鱼 #388",
+    "src": "archive/media/gemini-maoer-37-tangping.png",
+    "format": "PNG",
+    "preview": "archive/previews/gemini-maoer-37-tangping.webp",
+    "tags": [
+      "大肥鱼",
+      "鲸鱼娘",
+      "DeepSeek"
+    ],
+    "featured": false,
+    "selfMade": true,
+    "animated": false,
+    "width": 480,
+    "height": 480
+  },
+  {
+    "id": "gemini-maoer-38-moyu.png",
+    "origin": "archive",
+    "name": "大肥鱼 #389",
+    "src": "archive/media/gemini-maoer-38-moyu.png",
+    "format": "PNG",
+    "preview": "archive/previews/gemini-maoer-38-moyu.webp",
+    "tags": [
+      "大肥鱼",
+      "鲸鱼娘",
+      "DeepSeek"
+    ],
+    "featured": false,
+    "selfMade": true,
+    "animated": false,
+    "width": 480,
+    "height": 480
+  },
+  {
+    "id": "gemini-maoer-39-xiayu-la.png",
+    "origin": "archive",
+    "name": "大肥鱼 #390",
+    "src": "archive/media/gemini-maoer-39-xiayu-la.png",
+    "format": "PNG",
+    "preview": "archive/previews/gemini-maoer-39-xiayu-la.webp",
+    "tags": [
+      "大肥鱼",
+      "鲸鱼娘",
+      "DeepSeek"
+    ],
+    "featured": false,
+    "selfMade": true,
+    "animated": false,
+    "width": 480,
+    "height": 480
+  },
+  {
+    "id": "gemini-maoer-40-meidian-le.png",
+    "origin": "archive",
+    "name": "大肥鱼 #391",
+    "src": "archive/media/gemini-maoer-40-meidian-le.png",
+    "format": "PNG",
+    "preview": "archive/previews/gemini-maoer-40-meidian-le.webp",
+    "tags": [
+      "大肥鱼",
+      "鲸鱼娘",
+      "DeepSeek"
+    ],
+    "featured": false,
+    "selfMade": true,
+    "animated": false,
+    "width": 480,
+    "height": 480
+  },
+  {
+    "id": "gemini-maoer-41-tietie.png",
+    "origin": "archive",
+    "name": "大肥鱼 #392",
+    "src": "archive/media/gemini-maoer-41-tietie.png",
+    "format": "PNG",
+    "preview": "archive/previews/gemini-maoer-41-tietie.webp",
+    "tags": [
+      "大肥鱼",
+      "鲸鱼娘",
+      "DeepSeek"
+    ],
+    "featured": false,
+    "selfMade": true,
+    "animated": false,
+    "width": 480,
+    "height": 480
+  },
+  {
+    "id": "gemini-maoer-42-shengri-kuaile.png",
+    "origin": "archive",
+    "name": "大肥鱼 #393",
+    "src": "archive/media/gemini-maoer-42-shengri-kuaile.png",
+    "format": "PNG",
+    "preview": "archive/previews/gemini-maoer-42-shengri-kuaile.webp",
+    "tags": [
+      "大肥鱼",
+      "鲸鱼娘",
+      "DeepSeek"
+    ],
+    "featured": false,
+    "selfMade": true,
+    "animated": false,
+    "width": 480,
+    "height": 480
+  },
+  {
+    "id": "glm-jieguochongci.png",
+    "origin": "archive",
+    "name": "大肥鱼 #394",
     "src": "archive/media/glm-jieguochongci.png",
     "format": "PNG",
     "preview": "archive/previews/glm-jieguochongci.webp",
@@ -6399,7 +7155,7 @@
   {
     "id": "other-kuangye-baole.png",
     "origin": "archive",
-    "name": "大肥鱼 #353",
+    "name": "大肥鱼 #395",
     "src": "archive/media/other-kuangye-baole.png",
     "format": "PNG",
     "preview": "archive/previews/other-kuangye-baole.webp",
